@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/Launcher.cs
+!/build.ps1
+!/LICENSE
+!/VCMI-LICENSE.txt
+!/VCMI-AUTHORS.h
+!/NOTICE.md
+!/publish.ps1
